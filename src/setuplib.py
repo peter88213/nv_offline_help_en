@@ -6,10 +6,12 @@ Copyright (c) 2024-2026 Peter Triesberger
 For further information see https://github.com/peter88213/nv_offline_help_en
 License: GNU GPLv3 (https://www.gnu.org/licenses/gpl-3.0.en.html)
 """
+import glob
 import os
 from pathlib import Path
 from shutil import copy2
 from shutil import copytree
+from shutil import rmtree
 import sys
 import zipfile
 
@@ -35,6 +37,17 @@ def cp_tree(sourceDir, targetDir):
     copytree(sourceDir, f'{targetDir}/{sourceDir}', dirs_exist_ok=True)
 
 
+def clean_up_target_directory(pluginDir, helpDir):
+    rmtree(helpDir, ignore_errors=True)
+    filesToDelete = glob.glob(f'{pluginDir}/nv_offline_help_*.py')
+    for file in filesToDelete:
+        try:
+            os.remove(file)
+            print(f'"{os.path.normpath(file)}" removed.')
+        except:
+            pass
+
+
 def install(zipped):
     if zipped:
         copy_file = extract_file
@@ -53,6 +66,16 @@ def install(zipped):
     if os.path.isdir(applicationDir):
         pluginDir = f'{applicationDir}/plugin'
         os.makedirs(pluginDir, exist_ok=True)
+
+        # Clean up the target directory
+        rmtree(f'{applicationDir}/help', ignore_errors=True)
+        filesToDelete = glob.glob(f'{pluginDir}/nv_offline_help_*.py')
+        for file in filesToDelete:
+            try:
+                os.remove(file)
+                print(f'"{os.path.normpath(file)}" removed.')
+            except:
+                pass
 
         # Install the plugin.
         print(f'Copying "{PLUGIN}" ...')
