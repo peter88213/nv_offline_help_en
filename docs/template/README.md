@@ -9,7 +9,8 @@ The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps
 The setup script copies the HTML help pages to the novelibre installation directory. 
 The plugin automatically redirects help requests to the locally installed help pages. 
 
-> [!WARNING]
+> **Warning**
+>
 > There's no guarantee that this plugin will always provide the most up-to-date help pages.
 > So only install it if you absolutely need a help feature while you don't have Internet access. 
 
