@@ -1,6 +1,8 @@
-# nv_offline_help_en
+[Home](https://peter88213.github.io/novelibre-en/) > nv_offline_help_en plugin
 
-The [novelibre](https://github.com/peter88213/novelibre/) Python program helps authors organize novels.  
+---
+
+The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps authors organize novels.  
 
 *nv_offline_help_en* is a plugin providing offline help pages, replacing the built-in online help. 
 
@@ -14,7 +16,7 @@ The plugin automatically redirects help requests to the locally installed help p
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version 5.63+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version 5.63+
 
 ## Download and install
 
@@ -25,7 +27,8 @@ Download the latest release [nv_offline_help_en_v5.69.0.pyz](https://github.com/
 - Launch *nv_offline_help_en_v5.69.0.pyz* by double-clicking (Windows desktop),
 - or execute `python nv_offline_help_en_v5.69.0.pyz` (Windows), resp. `python3 nv_offline_help_en_v5.69.0.pyz` (Linux) on the command line.
 
-> [!IMPORTANT]
+> **Important**
+>
 > Many web browsers recognize the download as an executable file and offer to open it immediately. 
 > This starts the installation under Windows.
 > 
