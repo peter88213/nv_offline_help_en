@@ -1,14 +1,14 @@
-[Project homepage](https://github.com/peter88213/nv_offline_help_en) > Instructions for use
+[Home](https://peter88213.github.io/novelibre-en/) > [nv_offline_help_en plugin](../) > Instructions for use
 
 --- 
 
-Offline help pages for [novelibre](https://github.com/peter88213/novelibre/). 
+Offline help pages for [novelibre](https://peter88213.github.io/novelibre-en/). 
 
 ---
 
 # Installation
 
-If [novelibre](https://github.com/peter88213/novelibre/) is installed, the setup script *setup.py* 
+If [novelibre](https://peter88213.github.io/novelibre-en/) is installed, the setup script *setup.py* 
 installs the *nv_offline_help_en* plugin in the *novelibre* plugin directory, 
 and copies the HTML help pages to the novelibre installation directory. 
 
